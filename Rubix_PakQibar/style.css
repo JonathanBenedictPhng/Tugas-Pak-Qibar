@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #f1f2f6, #dfe4ea);
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-start; /* ubah dari center ke flex-start */
+  align-items: flex-start; /* ubah dari center ke flex-start */
+  padding: 40px; /* biar tidak mepet tepi */
+  height: 100vh;
+}
+
+.rubik {
+  display: flex;
+  flex-wrap: wrap;
+  width: 240px;
+  height: 240px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.kotak {
+  width: 70px;
+  height: 70px;
+  margin: 5px;
+  background-color: red;
+  border-radius: 5px;
+}
