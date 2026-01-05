@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>2025 Wrapped - Desember</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #fff;
+        }
+
+        .card {
+            max-width: 760px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+            animation: fadeIn 1.2s ease;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #ffb703;
+            color: #000;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 500;
+            color: #ffb703;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #eaeaea;
+        }
+
+        .highlight {
+            color: #ffb703;
+            font-weight: 600;
+        }
+
+        /* FOTO KENANGAN */
+        .photo-wrapper {
+            margin: 30px 0;
+            border-radius: 16px;
+            overflow: hidden;
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .photo-wrapper img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo-caption {
+            padding: 14px 18px;
+            font-size: 14px;
+            text-align: center;
+            background: rgba(0,0,0,0.45);
+            color: #ffb703;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            opacity: 0.7;
+            text-align: right;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            .card {
+                padding: 25px;
+            }
+            .photo-wrapper img {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="badge">2025 WRAPPED</div>
+
+        <h1>Desember</h1>
+        <h2>Bulan Terbaikku</h2>
+
+        <p>
+            Desember menjadi bulan terbaikku di tahun <span class="highlight">2025</span>.
+            Setelah melewati ujian, aku akhirnya bisa bernapas lega dan menikmati hasil dari
+            usaha selama satu semester.
+        </p>
+
+        <!-- FOTO KENANGAN -->
+        <div class="photo-wrapper">
+            <img src="file:///C:/Users/Jonathan/Downloads/7cb2e30e-731d-4746-bf0a-f0a54d4f0bd4.png" alt="Foto Kenangan Desember">
+            <div class="photo-caption">
+                Classmeet & Liburan — Desember 2025
+            </div>
+        </div>
+
+        <p>
+            Liburan memberi waktu untuk beristirahat, sementara
+            <span class="highlight">classmeet</span> menghadirkan kebersamaan,
+            tawa, dan momen seru bersama teman-teman.
+            Desember mengajarkanku bahwa setiap usaha pantas dirayakan.
+        </p>
+
+        <div class="footer">
+            — My 2025 Story
+        </div>
+    </div>
+
+</body>
+</html>
